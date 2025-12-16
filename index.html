@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Series y Películas</title>
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">🎬 Deivflix</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">Disfruta de lo nuevo</span>
+      <h1>Explora series y películas</h1>
+      <p>Busca, descubre y revisa nuestro gran contenido</p>
+
+      <form id="searchForm" class="search">
+        <input id="query" type="search" placeholder="Ej: Breaking Bad, Dark..." required />
+        <button type="submit">Buscar</button>
+      </form>
+
+      <div id="status" class="status"></div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Resultados</h2>
+      <div id="results" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>David Brito</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script type="module" src="src/js/main.js"></script>
+</body>
+</html>
